@@ -195,6 +195,10 @@ http://62.1.176.18:8888/extra/index.m3u8
 https://rtmp.win:3929/live/epiruslive.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36&Referer=https://rtmp.win/
 #EXTINF:-1 group-title="ΠΕΡΙΦΕΡΕΙΑΚΑ"  tvg-id="EPIRUS TV1" tvg-logo="hub://logs/ipirostv1.webp" tvg-name="ΗΠΕΙΡΟΣ TV1 (ΔΥΤΙΚΗΣ ΕΛΛΑΔΑΣ)" tvg-website="https://www.epirustv1.eu/" ,ΗΠΕΙΡΟΣ TV1 (Backup) (ΔΥΤΙΚΗΣ ΕΛΛΑΔΑΣ)
 https://www.epirustv1.eu/|weballdig
+#EXTINF:-1 group-title="ΠΕΡΙΦΕΡΕΙΑΚΑ"  tvg-id="FLASH TV" tvg-logo="hub://logs/flash.webp" tvg-name="Flash tv (Δ. ΜΑΚΕΔΟΝΙΑΣ)" tvg-website="https://flash-tv.gr/" ,Flash tv (Δ. ΜΑΚΕΔΟΝΙΑΣ)
+https://flash-tv.gr/live/|weballdig
+#EXTINF:-1 group-title="ΠΕΡΙΦΕΡΕΙΑΚΑ"  tvg-id="FLASH TV" tvg-logo="hub://logs/flash.webp" tvg-name="Flash tv (Δ. ΜΑΚΕΔΟΝΙΑΣ)" tvg-website="https://flash-tv.gr/" ,Flash tv (Δ. ΜΑΚΕΔΟΝΙΑΣ) (ΕΝΑΛΛΑΚΤΙΚΟ)
+https://www.twitch.tv/flashtvofficial2008|weballdig
 #EXTINF:-1 group-title="ΠΕΡΙΦΕΡΕΙΑΚΑ" tvg-id="FORMedia TV" tvg-logo="hub://logs/form-media-tv.webp" tvg-website="https://formediatv.gr/" ,FORMedia TV (ΘΕΣΣΑΛΙΑΣ)
 https://mercury.32bit.gr:19360/formediatv/formediatv.m3u8
 #EXTINF:-1 group-title="ΠΕΡΙΦΕΡΕΙΑΚΑ" tvg-id="HLEKTRA TV" tvg-logo="hub://logs/hlektra.webp"  ,Ηλέκτρα (ΠΕΛΟΠΟΝΝΗΣΟΥ)
