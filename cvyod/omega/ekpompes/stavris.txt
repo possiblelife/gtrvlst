@@ -548,3 +548,5 @@ https://www.omegatv.com.cy/cgibin/hweb?-A=227439&-V=vod|webfulldig
 https://www.omegatv.com.cy/cgibin/hweb?-A=227137&-V=vod|webfulldig
 #EXTINF:-1 group-title="Season 7",Σεζόν 07 Επεισόδιο 009 ΕΠΙΠΛΟΓΚΟΥΡΜΕΔΙΕΣ - GARLIC PARMESAN HASH BROWNS,BURGER ΜΕ ΚΟΤΟΠΟΥΛΟ,ΚΑΡΥΔΑΤΟ
 https://www.omegatv.com.cy/cgibin/hweb?-A=227444&-V=vod|webfulldig
+#EXTINF:-1 group-title="Season 7",Σεζόν 07 Επεισόδιο 010 ΕΠΙΠΛΟΓΚΟΥΡΜΕΔΙΕΣ - ΤΥΡΟΠΙΤΑ ΧΩΡΙΣ ΦΥΛΛΟ ,ΦΑΚΕΣ ΜΟΥΤΖΕΝΤΡΑ,ΧΟΥΜΟΥΣ ,BROWNIE COOKIE
+https://www.omegatv.com.cy/cgibin/hweb?-A=227467&-V=vod|webfulldig

@@ -1,7 +1,7 @@
-#EXTINF:-1 group-title="κύκλος 01",Chef στην κουζίνα σας, με τον Βαγγέλη Δρίσκα | Επεισόδιο 2, κύκλος 01
-https://www.tvopen.gr/watch/184542/chefsthnkoyzinasasmetonbaggelhdriska7cepeisodio2kyklos01|webvidfulldig
 #EXTINF:-1 group-title="κύκλος 01",Chef στην κουζίνα σας, με τον Βαγγέλη Δρίσκα | Επεισόδιο 1, κύκλος 01
 https://www.tvopen.gr/watch/184465/chefsthnkoyzinasasmetonbaggelhdriska7cepeisodio1kyklos01|webvidfulldig
+#EXTINF:-1 group-title="κύκλος 01",Chef στην κουζίνα σας, με τον Βαγγέλη Δρίσκα | Επεισόδιο 2, κύκλος 01
+https://www.tvopen.gr/watch/184542/chefsthnkoyzinasasmetonbaggelhdriska7cepeisodio2kyklos01|webvidfulldig
 #EXTINF:-1 group-title="κύκλος 01",Chef στην κουζίνα σας, με τον Βαγγέλη Δρίσκα | Επεισόδιο 3, κύκλος 01
 https://www.tvopen.gr/watch/185278/chefsthnkoyzinasasmetonbaggelhdriska7cepeisodio3kyklos01|webvidfulldig
 #EXTINF:-1 group-title="κύκλος 01",Chef στην κουζίνα σας, με τον Βαγγέλη Δρίσκα | Επεισόδιο 4, κύκλος 01
@@ -50,10 +50,10 @@ https://www.tvopen.gr/watch/193509/chefsthnkoyzinasasmetonbaggelhdriska7cepeisod
 https://www.tvopen.gr/watch/194084/chefsthnkoyzinasasmetonbaggelhdriska7cepeisodio25kyklos01|webvidfulldig
 #EXTINF:-1 group-title="κύκλος 01",Chef στην κουζίνα σας, με τον Βαγγέλη Δρίσκα | Επεισόδιο 26, κύκλος 01
 https://www.tvopen.gr/watch/194159/chefsthnkoyzinasasmetonbaggelhdriska7cepeisodio26kyklos01|webvidfulldig
-#EXTINF:-1 group-title="κύκλος 01",Chef στην κουζίνα σας, με τον Βαγγέλη Δρίσκα | Επεισόδιο 27, κύκλος 01
-https://www.tvopen.gr/watch/195878/chefsthnkoyzinasasmetonbaggelhdriska7cepeisodio27kyklos01|webvidfulldig
 #EXTINF:-1 group-title="κύκλος 01",Chef στην κουζίνα σας, με τον Βαγγέλη Δρίσκα | Επεισόδιο 28, κύκλος 01
 https://www.tvopen.gr/watch/195960/chefsthnkoyzinasasmetonbaggelhdriska7cepeisodio28kyklos01|webvidfulldig
+#EXTINF:-1 group-title="κύκλος 01",Chef στην κουζίνα σας, με τον Βαγγέλη Δρίσκα | Επεισόδιο 27, κύκλος 01
+https://www.tvopen.gr/watch/195878/chefsthnkoyzinasasmetonbaggelhdriska7cepeisodio27kyklos01|webvidfulldig
 #EXTINF:-1 group-title="κύκλος 01",Chef στην κουζίνα σας, με τον Βαγγέλη Δρίσκα | Επεισόδιο 29, κύκλος 01
 https://www.tvopen.gr/watch/196566/chefsthnkoyzinasasmetonbaggelhdriska7cepeisodio29kyklos01|webvidfulldig
 #EXTINF:-1 group-title="κύκλος 01",Chef στην κουζίνα σας, με τον Βαγγέλη Δρίσκα | Επεισόδιο 30, κύκλος 01
@@ -356,3 +356,7 @@ https://www.tvopen.gr/watch/283514/chefsthnkoyzinasasmetonbaggelhdriska7cepeisod
 https://www.tvopen.gr/watch/284088/chefsthnkoyzinasasmetonbaggelhdriska7cepeisodio19kyklos4|webvidfulldig
 #EXTINF:-1 group-title="κύκλος 4",Chef στην κουζίνα σας με τον Βαγγέλη Δρίσκα | Επεισόδιο 20, κύκλος 4
 https://www.tvopen.gr/watch/284138/chefsthnkoyzinasasmetonbaggelhdriska7cepeisodio20kyklos4|webvidfulldig
+#EXTINF:-1 group-title="κύκλος 4",Chef στην κουζίνα σας με τον Βαγγέλη Δρίσκα | Επεισόδιο 21, κύκλος 4
+https://www.tvopen.gr/watch/284696/chefsthnkoyzinasasmetonbaggelhdriska7cepeisodio21kyklos4|webvidfulldig
+#EXTINF:-1 group-title="κύκλος 4",Chef στην κουζίνα σας με τον Βαγγέλη Δρίσκα | Επεισόδιο 22, κύκλος 4
+https://www.tvopen.gr/watch/284755/chefsthnkoyzinasasmetonbaggelhdriska7cepeisodio22kyklos4|webvidfulldig

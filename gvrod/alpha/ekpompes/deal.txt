@@ -1,7 +1,3 @@
-#EXTINF:-1 group-title="Σεζόν 10",Σ10 - ΕΠΕΙΣΟΔΙΟ 7
-https://www.alphatv.gr/show/deal/show-episode/776847-s10-epeisodio-7/|webvidfulldig
-#EXTINF:-1 group-title="Σεζόν 10",Σ10 - ΕΠΕΙΣΟΔΙΟ 8
-https://www.alphatv.gr/show/deal/show-episode/776850-s10-epeisodio-8/|webvidfulldig
 #EXTINF:-1 group-title="Σεζόν 10",Σ10 - ΕΠΕΙΣΟΔΙΟ 9
 https://www.alphatv.gr/show/deal/show-episode/776853-s10-epeisodio-9/|webvidfulldig
 #EXTINF:-1 group-title="Σεζόν 10",Σ10 - ΕΠΕΙΣΟΔΙΟ 10
@@ -34,3 +30,7 @@ https://www.alphatv.gr/show/deal/show-episode/790321-s10-epeisodio-22/|webvidful
 https://www.alphatv.gr/show/deal/show-episode/790324-s10-epeisodio-23/|webvidfulldig
 #EXTINF:-1 group-title="Σεζόν 10",Σ10 - ΕΠΕΙΣΟΔΙΟ 24
 https://www.alphatv.gr/show/deal/show-episode/790328-s10-epeisodio-24/|webvidfulldig
+#EXTINF:-1 group-title="Σεζόν 10",Σ10 - ΕΠΕΙΣΟΔΙΟ 25
+https://www.alphatv.gr/show/deal/show-episode/790331-s10-epeisodio-25/|webvidfulldig
+#EXTINF:-1 group-title="Σεζόν 10",Σ10 - ΕΠΕΙΣΟΔΙΟ 26
+https://www.alphatv.gr/show/deal/show-episode/795001-s10-epeisodio-26/|webvidfulldig
