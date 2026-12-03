@@ -26,8 +26,6 @@ https://www.skai.gr/tv/episode/seires/mple-ores/2026-09-23-21|webvidfulldig
 https://www.skai.gr/tv/episode/seires/mple-ores/2026-09-23-22|webvidfulldig
 #EXTINF:-1 group-title="Σεζόν 2026-2027",Μπλε Ώρες | Επεισόδιο 14 24/09/2026 
 https://www.skai.gr/tv/episode/seires/mple-ores/2026-09-24-21|webvidfulldig
-#EXTINF:-1 group-title="Σεζόν 2026-2027",Μπλε Ώρες | Επεισόδιο 15 24/09/2026 
-https://www.skai.gr/tv/episode/seires/mple-ores/2026-09-24-22|webvidfulldig
 #EXTINF:-1 group-title="Σεζόν 2026-2027",Μπλε Ώρες | Επεισόδιο 16 25/09/2026 
 https://www.skai.gr/tv/episode/seires/mple-ores/2026-09-25-21|webvidfulldig
 #EXTINF:-1 group-title="Σεζόν 2026-2027",Μπλε Ώρες | Επεισόδιο 17 28/09/2026 
@@ -52,6 +50,8 @@ https://www.skai.gr/tv/episode/seires/mple-ores/2026-10-08-21|webvidfulldig
 https://www.skai.gr/tv/episode/seires/mple-ores/2026-10-09-21|webvidfulldig
 #EXTINF:-1 group-title="Σεζόν 2026-2027",Μπλε Ώρες | Επεισόδιο 27 12/10/2026 
 https://www.skai.gr/tv/episode/seires/mple-ores/2026-10-12-21|webvidfulldig
+#EXTINF:-1 group-title="Σεζόν 2026-2027",Μπλε Ώρες | Επεισόδιο 27 12/10/2026 
+https://www.skai.gr/tv/episode/seires/mple-ores/2026-10-12-21|webvidfulldig
 #EXTINF:-1 group-title="Σεζόν 2026-2027",Μπλε Ώρες | Επεισόδιο 28 13/10/2026 
 https://www.skai.gr/tv/episode/seires/mple-ores/2026-10-13-21|webvidfulldig
 #EXTINF:-1 group-title="Σεζόν 2026-2027",Μπλε Ώρες | Επεισόδιο 29 14/10/2026 
@@ -74,8 +74,6 @@ https://www.skai.gr/tv/episode/seires/mple-ores/2026-10-23-21|webvidfulldig
 https://www.skai.gr/tv/episode/seires/mple-ores/2026-10-26-21|webvidfulldig
 #EXTINF:-1 group-title="Σεζόν 2026-2027",Μπλε Ώρες | Επεισόδιο 38 27/10/2026 
 https://www.skai.gr/tv/episode/seires/mple-ores/2026-10-27-21|webvidfulldig
-#EXTINF:-1 group-title="Σεζόν 2026-2027",Μπλε Ώρες | Επεισόδιο 39 29/10/2026 
-https://www.skai.gr/tv/episode/seires/mple-ores/2026-10-29-21|webvidfulldig
 #EXTINF:-1 group-title="Σεζόν 2026-2027",Μπλε Ώρες | Επεισόδιο 40 30/10/2026 
 https://www.skai.gr/tv/episode/seires/mple-ores/2026-10-30-21|webvidfulldig
 #EXTINF:-1 group-title="Σεζόν 2026-2027",Μπλε Ώρες | Επεισόδιο 41 02/11/2026 
@@ -120,3 +118,7 @@ https://www.skai.gr/tv/episode/seires/mple-ores/2026-11-26-21|webvidfulldig
 https://www.skai.gr/tv/episode/seires/mple-ores/2026-11-27-21|webvidfulldig
 #EXTINF:-1 group-title="Σεζόν 2026-2027",Μπλε Ώρες | Επεισόδιο 61 30/11/2026 
 https://www.skai.gr/tv/episode/seires/mple-ores/2026-11-30-21|webvidfulldig
+#EXTINF:-1 group-title="Σεζόν 2026-2027",Μπλε Ώρες | Επεισόδιο 62 01/12/2026 
+https://www.skai.gr/tv/episode/seires/mple-ores/2026-12-01-21|webvidfulldig
+#EXTINF:-1 group-title="Σεζόν 2026-2027",Μπλε Ώρες | Επεισόδιο 63 02/12/2026 
+https://www.skai.gr/tv/episode/seires/mple-ores/2026-12-02-21|webvidfulldig
