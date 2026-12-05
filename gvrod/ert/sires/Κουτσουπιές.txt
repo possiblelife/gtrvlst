@@ -78,3 +78,13 @@ https://ert-ucdn.broadpeak-aas.com/bpk-vod/vod-nodrm/default/PS058511-0038-kouts
 https://ert-ucdn.broadpeak-aas.com/bpk-vod/vod-nodrm/default/PS058511-0039-koutsoupies/PS058511-0039-koutsoupies/index.m3u8
 #EXTINF:-1 group-title="Season 1",Ε40 ‧ Κουτσουπιές
 https://ert-ucdn.broadpeak-aas.com/bpk-vod/vod-nodrm/default/PS058511-0040-koutsoupies/PS058511-0040-koutsoupies/index.m3u8
+#EXTINF:-1 group-title="Season 1",Ε41 ‧ Κουτσουπιές
+https://ert-ucdn.broadpeak-aas.com/bpk-vod/vod-nodrm/default/PS058511-0041-koutsoupies/PS058511-0041-koutsoupies/index.m3u8
+#EXTINF:-1 group-title="Season 1",Ε42 ‧ Κουτσουπιές
+https://ert-ucdn.broadpeak-aas.com/bpk-vod/vod-nodrm/default/PS058511-0042-koutsoupies/PS058511-0042-koutsoupies/index.m3u8
+#EXTINF:-1 group-title="Season 1",Ε43 ‧ Κουτσουπιές
+https://ert-ucdn.broadpeak-aas.com/bpk-vod/vod-nodrm/default/PS058511-0043-koutsoupies/PS058511-0043-koutsoupies/index.m3u8
+#EXTINF:-1 group-title="Season 1",Ε44 ‧ Κουτσουπιές
+https://ert-ucdn.broadpeak-aas.com/bpk-vod/vod-nodrm/default/PS058511-0044-koutsoupies/PS058511-0044-koutsoupies/index.m3u8
+#EXTINF:-1 group-title="Season 1",Ε45 ‧ Κουτσουπιές
+https://ert-ucdn.broadpeak-aas.com/bpk-vod/vod-nodrm/default/PS058511-0045-koutsoupies/PS058511-0045-koutsoupies/index.m3u8
