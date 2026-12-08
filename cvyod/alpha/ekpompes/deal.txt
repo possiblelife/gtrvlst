@@ -3446,3 +3446,5 @@ https://www.alphacyprus.com.cy/shows/entertainment/deal/webtv/021226|webvidfulld
 https://www.alphacyprus.com.cy/shows/entertainment/deal/webtv/031226|webvidfulldig
 #EXTINF:-1 group-title="Season 9",04/12/26
 https://www.alphacyprus.com.cy/shows/entertainment/deal/webtv/041226|webvidfulldig
+#EXTINF:-1 group-title="Season 9",07/12/26
+https://www.alphacyprus.com.cy/shows/entertainment/deal/webtv/071226|webvidfulldig

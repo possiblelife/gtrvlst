@@ -3058,3 +3058,5 @@ https://www.omegatv.com.cy/cgibin/hweb?-A=227510&-V=vod|webfulldig
 https://www.omegatv.com.cy/cgibin/hweb?-A=227813&-V=vod|webfulldig
 #EXTINF:-1 group-title="Season 8",03/12/2026 ΑΙΧΜΕΣ
 https://www.omegatv.com.cy/cgibin/hweb?-A=227857&-V=vod|webfulldig
+#EXTINF:-1 group-title="Season 8",04/12/2026 ΑΙΧΜΕΣ
+https://www.omegatv.com.cy/cgibin/hweb?-A=227862&-V=vod|webfulldig

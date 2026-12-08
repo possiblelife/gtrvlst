@@ -1262,8 +1262,6 @@ https://www.tvopen.gr/watch/281016/kathedrikostoyagdomnioytomaysoleiotoydioklhti
 https://www.tvopen.gr/watch/282265/algkerohmesaionikhmikrhbarkelonhthsmageytikhssardhnias|webvidfulldig
 #EXTINF:-1 group-title="Όλα τα επεισόδια",Σαρδηνία: Βασιλική της Αγίας Τριάδας της Σακάρτζια
 https://www.tvopen.gr/watch/282266/sardhniabasilikhthsagiastriadasthssakartzia|webvidfulldig
-#EXTINF:-1 group-title="Όλα τα επεισόδια",«ΕΙΚΟΝΕΣ» με τον Τάσο Δούση - Νεπάλ
-https://www.tvopen.gr/watch/284760/eikonesmetontasodoyshnepal|webvidfulldig
 #EXTINF:-1 group-title="Όλα τα επεισόδια",Εικόνες με τον Τάσο Δούση - Ρουμανία  Γ μέρος
 https://www.tvopen.gr/watch/262451/eikonesmetontasodoyshroymaniagmeros|webvidfulldig
 #EXTINF:-1 group-title="Όλα τα επεισόδια",Εικόνες με τον Τάσο Δούση | Καππαδοκία, Α' μέρος
@@ -1784,3 +1782,11 @@ https://www.tvopen.gr/watch/282891/eikonesmetontasodoyshsardhniameros2o|webvidfu
 https://www.tvopen.gr/watch/283665/eikonesmetontasodoyshsardhniameros3o|webvidfulldig
 #EXTINF:-1 group-title="Όλα τα επεισόδια",Εικόνες με τον Τάσο Δούση - Κορσική
 https://www.tvopen.gr/watch/284141/eikonesmetontasodoyshkorsikh|webvidfulldig
+#EXTINF:-1 group-title="Όλα τα επεισόδια",«ΕΙΚΟΝΕΣ» με τον Τάσο Δούση - Νεπάλ
+https://www.tvopen.gr/watch/284760/eikonesmetontasodoyshnepal|webvidfulldig
+#EXTINF:-1 group-title="Όλα τα επεισόδια",Πατάν: Τα εντυπωσιακά μνημεία της «Πόλης της Ομορφιάς»
+https://www.tvopen.gr/watch/285405/patantaentyposiakamnhmeiathspolhsthsomorfias|webvidfulldig
+#EXTINF:-1 group-title="Όλα τα επεισόδια",«ΕΙΚΟΝΕΣ» με τον Τάσο Δούση - Νεπάλ Μέρος 2ο
+https://www.tvopen.gr/watch/285408/eikonesmetontasodoyshnepalmeros2o|webvidfulldig
+#EXTINF:-1 group-title="Όλα τα επεισόδια",Κατμαντού: Ο εντυπωσιακός «Ναός των Πιθήκων» και η ιερή του ιστορία
+https://www.tvopen.gr/watch/285407/katmantoyoentyposiakosnaostonpithhkonkaihierhtoyistoria|webvidfulldig
