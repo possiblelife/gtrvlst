@@ -349,7 +349,7 @@ https://vid1.megatv-ctv.com/mega/meganews/mpeg.2ts
 #EXTINF:-1 group-title="ΔΙΑΔΙΚΤΥΑΚΑ"  tvg-logo="hub://logs/mega_news.webp" tvg-website="https://www.megatv.com/meganews/" tvg-name="Mega News" ,Mega News (3)
 https://speech5.anixa.tv/megaCC/meganews/manifest.mpd
 #EXTINF:-1 group-title="ΔΙΑΔΙΚΤΥΑΚΑ"  tvg-logo="hub://logs/onenext.webp" tvg-website="https://onenext.weebly.com/" ,ONE NEXT
-https://onenext.weebly.com/|webfulldig
+https://183.giatvcdn.com/ssh101/ssh101/onenext15/playlist.m3u8
 #EXTINF:-1 group-title="ΔΙΑΔΙΚΤΥΑΚΑ"  tvg-logo="hub://logs/montreal.webp" ,Montreal
 http://live.greektv.ca/hls1/greektv.m3u8
 #EXTINF:-1 group-title="ΔΙΑΔΙΚΤΥΑΚΑ"  tvg-logo="hub://logs/greek_voice.webp" ,GREEK VOICE 
