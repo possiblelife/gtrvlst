@@ -532,3 +532,7 @@ https://www.omegatv.com.cy/cgibin/hweb?-A=227814&-V=vod|webfulldig
 https://www.omegatv.com.cy/cgibin/hweb?-A=227858&-V=vod|webfulldig
 #EXTINF:-1 group-title="Season 2",04/12/2026 ΠΑΜΕ ΠΑΡΕΑ
 https://www.omegatv.com.cy/cgibin/hweb?-A=227863&-V=vod|webfulldig
+#EXTINF:-1 group-title="Season 2",07/12/2026 ΠΑΜΕ ΠΑΡΕΑ
+https://www.omegatv.com.cy/cgibin/hweb?-A=227872&-V=vod|webfulldig
+#EXTINF:-1 group-title="Season 2",08/12/2026 ΠΑΜΕ ΠΑΡΕΑ
+https://www.omegatv.com.cy/cgibin/hweb?-A=227986&-V=vod|webfulldig

@@ -290,3 +290,7 @@ https://www.star.gr/tv/psychagogia/stars-system/4122026-stars-system|webfulldig
 https://www.star.gr/tv/psychagogia/stars-system/7122026-stars-system|webfulldig
 #EXTINF:-1 group-title="2026-2027",8.12.2026 - Stars System
 https://www.star.gr/tv/psychagogia/stars-system/8122026-stars-system|webfulldig
+#EXTINF:-1 group-title="2026-2027",9.12.2026 - Stars System
+https://www.star.gr/tv/psychagogia/stars-system/9122026-stars-system|webfulldig
+#EXTINF:-1 group-title="2026-2027",10.12.2026 - Stars System
+https://www.star.gr/tv/psychagogia/stars-system/10122026-stars-system|webfulldig
