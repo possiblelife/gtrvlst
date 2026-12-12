@@ -84,3 +84,5 @@ https://www.megatv.com/tvshows/2572237/epeisodio-41-42/|webfulldig
 https://www.megatv.com/tvshows/2585980/epeisodio-42-42/|webfulldig
 #EXTINF:-1 group-title="Όλα τα επεισόδια",Επεισόδιο 43
 https://www.megatv.com/tvshows/2585986/epeisodio-43-40/|webfulldig
+#EXTINF:-1 group-title="Όλα τα επεισόδια",Επεισόδιο 44
+https://www.megatv.com/tvshows/2594260/epeisodio-44-37/|webfulldig

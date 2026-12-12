@@ -360,6 +360,8 @@ https://www.tvopen.gr/watch/117503/riontetzaneiromagikohliobasilemaapotonlofoths
 https://www.tvopen.gr/watch/118490/ipanemahsikkaimodathparaliatoyriontetzaneiro|webvidfulldig
 #EXTINF:-1 group-title="Όλα τα επεισόδια",Πτήση με ανεμόπτερο πάνω από το Ρίο ντε Τζανέιρο
 https://www.tvopen.gr/watch/118491/pthshmeanemopteropanoapotoriontetzaneiro|webvidfulldig
+#EXTINF:-1 group-title="Όλα τα επεισόδια",Μπουένος Άιρες: Τάνγκο σόου σε εστιατόριο της Μπόκα
+https://www.tvopen.gr/watch/119550/mpoyenosairestangkosooyseestiatoriothsmpoka|webvidfulldig
 #EXTINF:-1 group-title="Όλα τα επεισόδια",Rio Scenarium: Το κλαμπ ζωντανός θρύλος του Ρίο ντε Τζανέιρο
 https://www.tvopen.gr/watch/118492/rioscenariumtoklampzontanosthrylostoyriontetzaneiro|webvidfulldig
 #EXTINF:-1 group-title="Όλα τα επεισόδια",Ράφτινγκ στους καταρράκτες Ιγκουασού
@@ -380,8 +382,6 @@ https://www.tvopen.gr/watch/119521/empanadastoxexoristoedesmatoympoyenosaires|we
 https://www.tvopen.gr/watch/119548/mpoyenosairestoentyposiakoktiriotoykogkresoy|webvidfulldig
 #EXTINF:-1 group-title="Όλα τα επεισόδια",Πιατσόλα τάνγκο: Το σπουδαιότερο show τάνγκο παγκοσμίως
 https://www.tvopen.gr/watch/119549/piatsolatangkotospoydaioteroshowtangkopagkosmios|webvidfulldig
-#EXTINF:-1 group-title="Όλα τα επεισόδια",Μπουένος Άιρες: Τάνγκο σόου σε εστιατόριο της Μπόκα
-https://www.tvopen.gr/watch/119550/mpoyenosairestangkosooyseestiatoriothsmpoka|webvidfulldig
 #EXTINF:-1 group-title="Όλα τα επεισόδια",Κάστρο της Χίου: Ένα ζωντανό μάθημα ιστορίας
 https://www.tvopen.gr/watch/120604/kastrothsxioyenazontanomathhmaistorias|webvidfulldig
 #EXTINF:-1 group-title="Όλα τα επεισόδια",Λιμάνι της Χίου: Το πιο ζωντανό σημείο της πόλης
@@ -1064,16 +1064,6 @@ https://www.tvopen.gr/watch/258787/eikonesmetontasodoyshkinabmeros|webvidfulldig
 https://www.tvopen.gr/watch/259243/pagodathsmegalhsagriasxhnastotoposhmothssian|webvidfulldig
 #EXTINF:-1 group-title="Όλα τα επεισόδια",Εικόνες με τον Τάσο Δούση – Κίνα  Γ’ Μέρος
 https://www.tvopen.gr/watch/259244/eikonesmetontasodoyshkinage28099meros|webvidfulldig
-#EXTINF:-1 group-title="Όλα τα επεισόδια",Ουάνγκλα: Το χωριό με τις σύγχρονες «Ραπουνζέλ»
-https://www.tvopen.gr/watch/259299/oyangklatoxoriometissygxronesrapoynzel|webvidfulldig
-#EXTINF:-1 group-title="Όλα τα επεισόδια",Εικόνες με τον Τάσο Δούση - Κίνα Δ μέρος
-https://www.tvopen.gr/watch/259300/eikonesmetontasodoyshkinadmeros|webvidfulldig
-#EXTINF:-1 group-title="Όλα τα επεισόδια",Γέφυρα Fuli-Το παραμύθι στην Κίνα
-https://www.tvopen.gr/watch/259684/gefyrafulitoparamythisthnkina|webvidfulldig
-#EXTINF:-1 group-title="Όλα τα επεισόδια",Σινγκπινκ,Κίνα: Στον ποταμό Λι για παραδοσιακό ψάρεμα
-https://www.tvopen.gr/watch/259685/singkpinkkinastonpotamoligiaparadosiakopsarema|webvidfulldig
-#EXTINF:-1 group-title="Όλα τα επεισόδια",Nanjing road -Εκεί που χτυπά η εμπορική καρδιά της Σαγκάη
-https://www.tvopen.gr/watch/259686/nanjingroadekeipoyxtypahemporikhkardiathssagkah|webvidfulldig
 #EXTINF:-1 group-title="Όλα τα επεισόδια",Εικόνες με τον Τάσο Δούση - Κίνα - Ε μέρος
 https://www.tvopen.gr/watch/259689/eikonesmetontasodoyshkinaemeros|webvidfulldig
 #EXTINF:-1 group-title="Όλα τα επεισόδια",Πύργος της Σαγκάης: Το σύμβολο της σύγχρονης μεγαλούπολης
@@ -1086,6 +1076,16 @@ https://www.tvopen.gr/watch/259747/eikonesmetontasodoyshkinazmeros|webvidfulldig
 https://www.tvopen.gr/watch/260496/stoatonyfasmatonkentroemporioyapotonmesaiona|webvidfulldig
 #EXTINF:-1 group-title="Όλα τα επεισόδια",Φλοριάνσκα: Ο πιο ιστορικός και εμπορικός δρόμος της πόλης
 https://www.tvopen.gr/watch/260497/florianskaopioistorikoskaiemporikosdromosthspolhs|webvidfulldig
+#EXTINF:-1 group-title="Όλα τα επεισόδια",Ουάνγκλα: Το χωριό με τις σύγχρονες «Ραπουνζέλ»
+https://www.tvopen.gr/watch/259299/oyangklatoxoriometissygxronesrapoynzel|webvidfulldig
+#EXTINF:-1 group-title="Όλα τα επεισόδια",Εικόνες με τον Τάσο Δούση - Κίνα Δ μέρος
+https://www.tvopen.gr/watch/259300/eikonesmetontasodoyshkinadmeros|webvidfulldig
+#EXTINF:-1 group-title="Όλα τα επεισόδια",Γέφυρα Fuli-Το παραμύθι στην Κίνα
+https://www.tvopen.gr/watch/259684/gefyrafulitoparamythisthnkina|webvidfulldig
+#EXTINF:-1 group-title="Όλα τα επεισόδια",Σινγκπινκ,Κίνα: Στον ποταμό Λι για παραδοσιακό ψάρεμα
+https://www.tvopen.gr/watch/259685/singkpinkkinastonpotamoligiaparadosiakopsarema|webvidfulldig
+#EXTINF:-1 group-title="Όλα τα επεισόδια",Nanjing road -Εκεί που χτυπά η εμπορική καρδιά της Σαγκάη
+https://www.tvopen.gr/watch/259686/nanjingroadekeipoyxtypahemporikhkardiathssagkah|webvidfulldig
 #EXTINF:-1 group-title="Όλα τα επεισόδια",Εικόνες με τον Τάσο Δούση - Πολωνία - Α Μέρος
 https://www.tvopen.gr/watch/260498/eikonesmetontasodoyshpoloniaameros|webvidfulldig
 #EXTINF:-1 group-title="Όλα τα επεισόδια",Εργοστάσιο Σίντλερ: Μια ιστορία ανθρωπιάς και θάρρους
