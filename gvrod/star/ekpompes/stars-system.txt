@@ -300,3 +300,7 @@ https://www.star.gr/tv/psychagogia/stars-system/11122026-stars-system|webfulldig
 https://www.star.gr/tv/psychagogia/stars-system/14122026-stars-system|webfulldig
 #EXTINF:-1 group-title="2026-2027",15.12.2026 - Stars System
 https://www.star.gr/tv/psychagogia/stars-system/15122026-stars-system|webfulldig
+#EXTINF:-1 group-title="2026-2027",16.12.2026 - Stars System
+https://www.star.gr/tv/psychagogia/stars-system/16122026-stars-system|webfulldig
+#EXTINF:-1 group-title="2026-2027",17.12.2026 - Stars System
+https://www.star.gr/tv/psychagogia/stars-system/17122026-stars-system|webfulldig
