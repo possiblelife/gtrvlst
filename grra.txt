@@ -1701,7 +1701,7 @@ https://cast1.asurahosting.com/proxy/aigiovoiceradio/live
 #EXTINF:-1 group-title="ΔΙΑΔΙΚΤΥΑΚΑ" tvg-genre="Sophisticated" tvg-logo="hub://logsrad/akradio.webp",AK Radio (Internet Radio)
 https://akradio.radiq.gr/listen/ak_radio/radio.mp3
 #EXTINF:-1 group-title="ΔΙΑΔΙΚΤΥΑΚΑ" tvg-genre="Ελληνικά Λαϊκά" tvg-logo="hub://logsrad/alepouwebradio.webp",Alepou (Internet Radio)
-https://stream.radiojar.com/h693vkmhe5uvv
+https://radio.alepou-radio.com/_alepou/source/16d2a039355d39172e25e9d3fabf105d/radio.mp3
 #EXTINF:-1 group-title="ΔΙΑΔΙΚΤΥΑΚΑ" tvg-genre="Θρησκευτικά" tvg-logo="hub://logsrad/tlig.webp",Αληθινή Εν Θεώ Ζωή (Internet Radio)
 https://stream.tligradio.org/listen/greek/radio.mp3
 #EXTINF:-1 group-title="ΔΙΑΔΙΚΤΥΑΚΑ" tvg-genre="Ροκ" tvg-logo="hub://logsrad/anapnoiradio.webp",Anapnoi Radio (Λειβαδιά)
