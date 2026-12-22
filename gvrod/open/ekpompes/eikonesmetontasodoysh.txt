@@ -1432,14 +1432,6 @@ https://www.tvopen.gr/watch/93808/eikonesmetontasodoysh7czimpampoyeae28099meros|
 https://www.tvopen.gr/watch/95045/eikonesmetontasodoysh7czimpampoyebe28099meros|webvidfulldig
 #EXTINF:-1 group-title="Όλα τα επεισόδια",Εικόνες με τον Τάσο Δούση | Παρίσι Α’ μέρος
 https://www.tvopen.gr/watch/96022/eikonesmetontasodoysh7cparisiae28099meros|webvidfulldig
-#EXTINF:-1 group-title="Όλα τα επεισόδια",Εικόνες με τον Τάσο Δούση | Παρίσι Β’ μέρος
-https://www.tvopen.gr/watch/97273/eikonesmetontasodoysh7cparisibe28099meros|webvidfulldig
-#EXTINF:-1 group-title="Όλα τα επεισόδια",Εικόνες με τον Τάσο Δούση | Αρκαδία Α’ μέρος
-https://www.tvopen.gr/watch/98222/eikonesmetontasodoysh7carkadiaae28099meros|webvidfulldig
-#EXTINF:-1 group-title="Όλα τα επεισόδια",Εικόνες με τον Τάσο Δούση | Αρκαδία Β’ μέρος
-https://www.tvopen.gr/watch/98323/eikonesmetontasodoysh7carkadiabe28099meros|webvidfulldig
-#EXTINF:-1 group-title="Όλα τα επεισόδια",Εικόνες με τον Τάσο Δούση | Κέιπ Τάουν Α’ μέρος
-https://www.tvopen.gr/watch/101101/eikonesmetontasodoysh7ckeiptaoynae28099meros|webvidfulldig
 #EXTINF:-1 group-title="Όλα τα επεισόδια",Εικόνες με τον Τάσο Δούση | Κέιπ Τάουν Β’ μέρος
 https://www.tvopen.gr/watch/100866/eikonesmetontasodoysh7ckeiptaoynbe28099meros|webvidfulldig
 #EXTINF:-1 group-title="Όλα τα επεισόδια",Εικόνες με τον Τάσο Δούση | Εθνικό πάρκο Κρούγκερ, Νότια Αφρική
@@ -1454,6 +1446,14 @@ https://www.tvopen.gr/watch/105791/eikonesmetontasodoysh7cirangiaznt|webvidfulld
 https://www.tvopen.gr/watch/106986/eikonesmetontasodoysh7ciranisfaxanameros|webvidfulldig
 #EXTINF:-1 group-title="Όλα τα επεισόδια",Εικόνες με τον Τάσο Δούση | Ιωάννινα, Α’ μέρος
 https://www.tvopen.gr/watch/111384/eikonesmetontasodoysh7cioanninaae28099meros|webvidfulldig
+#EXTINF:-1 group-title="Όλα τα επεισόδια",Εικόνες με τον Τάσο Δούση | Παρίσι Β’ μέρος
+https://www.tvopen.gr/watch/97273/eikonesmetontasodoysh7cparisibe28099meros|webvidfulldig
+#EXTINF:-1 group-title="Όλα τα επεισόδια",Εικόνες με τον Τάσο Δούση | Αρκαδία Α’ μέρος
+https://www.tvopen.gr/watch/98222/eikonesmetontasodoysh7carkadiaae28099meros|webvidfulldig
+#EXTINF:-1 group-title="Όλα τα επεισόδια",Εικόνες με τον Τάσο Δούση | Αρκαδία Β’ μέρος
+https://www.tvopen.gr/watch/98323/eikonesmetontasodoysh7carkadiabe28099meros|webvidfulldig
+#EXTINF:-1 group-title="Όλα τα επεισόδια",Εικόνες με τον Τάσο Δούση | Κέιπ Τάουν Α’ μέρος
+https://www.tvopen.gr/watch/101101/eikonesmetontasodoysh7ckeiptaoynae28099meros|webvidfulldig
 #EXTINF:-1 group-title="Όλα τα επεισόδια",Εικόνες με τον Τάσο Δούση | Ιωάννινα, Β’ μέρος
 https://www.tvopen.gr/watch/111383/eikonesmetontasodoysh7cioanninabe28099meros|webvidfulldig
 #EXTINF:-1 group-title="Όλα τα επεισόδια",Εικόνες με τον Τάσο Δούση | Ζαγοροχώρια, Α’ μέρος
@@ -1472,6 +1472,8 @@ https://www.tvopen.gr/watch/116227/eikonesmetontasodoysh7cseyxellesae28099meros|
 https://www.tvopen.gr/watch/116247/eikonesmetontasodoysh7cseyxellesbe28099meros|webvidfulldig
 #EXTINF:-1 group-title="Όλα τα επεισόδια",Εικόνες με τον Τάσο Δούση | Ρίο ντε Τζανέιρο Α’ μέρος
 https://www.tvopen.gr/watch/117234/eikonesmetontasodoysh7criontetzaneiroae28099meros|webvidfulldig
+#EXTINF:-1 group-title="Όλα τα επεισόδια",«ΕΙΚΟΝΕΣ» με τον Τάσο Δούση - Θιβέτ Μέρος 2ο
+https://www.tvopen.gr/watch/286713/eikonesmetontasodoyshthibetmeros2o|webvidfulldig
 #EXTINF:-1 group-title="Όλα τα επεισόδια",Εικόνες με τον Τάσο Δούση | Ρίο ντε Τζανέιρο Β’ μέρος
 https://www.tvopen.gr/watch/117278/eikonesmetontasodoysh7criontetzaneirobe28099meros|webvidfulldig
 #EXTINF:-1 group-title="Όλα τα επεισόδια",Εικόνες με τον Τάσο Δούση | Ρίο ντε Τζανέιρο Γ’ μέρος
@@ -1802,3 +1804,5 @@ https://www.tvopen.gr/watch/285407/katmantoyoentyposiakosnaostonpithhkonkaihierh
 https://www.tvopen.gr/watch/286102/eikonesmetontasodoyshnepalmeros3o|webvidfulldig
 #EXTINF:-1 group-title="Όλα τα επεισόδια",«ΕΙΚΟΝΕΣ» με τον Τάσο Δούση - Νεπάλ Μέρος 4ο
 https://www.tvopen.gr/watch/286105/eikonesmetontasodoyshnepalmeros4o|webvidfulldig
+#EXTINF:-1 group-title="Όλα τα επεισόδια",«ΕΙΚΟΝΕΣ» με τον Τάσο Δούση - Θιβέτ
+https://www.tvopen.gr/watch/286711/eikonesmetontasodoyshthibet|webvidfulldig

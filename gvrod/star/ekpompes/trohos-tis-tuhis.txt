@@ -3316,8 +3316,6 @@ https://www.star.gr/tv/psychagogia/trohos-tis-tuhis/26112026-trohos-tis-tuhis|we
 https://www.star.gr/tv/psychagogia/trohos-tis-tuhis/27112026-trohos-tis-tuhis|webfulldig
 #EXTINF:-1 group-title="Season 10",30.11.2026 - Τροχός της Τύχης
 https://www.star.gr/tv/psychagogia/trohos-tis-tuhis/30112026-trohos-tis-tuhis|webfulldig
-#EXTINF:-1 group-title="Season 10",7.12.2026 - Τροχός της Τύχης
-https://www.star.gr/tv/psychagogia/trohos-tis-tuhis/7122026-trohos-tis-tuhis|webfulldig
 #EXTINF:-1 group-title="Season 10",8.12.2026 - Τροχός της Τύχης
 https://www.star.gr/tv/psychagogia/trohos-tis-tuhis/8122026-trohos-tis-tuhis|webfulldig
 #EXTINF:-1 group-title="Season 10",9.12.2026 - Τροχός της Τύχης
@@ -3334,3 +3332,5 @@ https://www.star.gr/tv/psychagogia/trohos-tis-tuhis/15122026-trohos-tis-tuhis|we
 https://www.star.gr/tv/psychagogia/trohos-tis-tuhis/17122026-trohos-tis-tuhis|webfulldig
 #EXTINF:-1 group-title="Season 10",18.12.2026 - Τροχός της Τύχης
 https://www.star.gr/tv/psychagogia/trohos-tis-tuhis/18122026-trohos-tis-tuhis|webfulldig
+#EXTINF:-1 group-title="Season 10",21.12.2026 - Τροχός της Τύχης
+https://www.star.gr/tv/psychagogia/trohos-tis-tuhis/21122026-trohos-tis-tuhis|webfulldig
