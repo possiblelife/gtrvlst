@@ -550,3 +550,5 @@ https://www.omegatv.com.cy/cgibin/hweb?-A=227137&-V=vod|webfulldig
 https://www.omegatv.com.cy/cgibin/hweb?-A=227444&-V=vod|webfulldig
 #EXTINF:-1 group-title="Season 7",Σεζόν 07 Επεισόδιο 010 ΕΠΙΠΛΟΓΚΟΥΡΜΕΔΙΕΣ - ΤΥΡΟΠΙΤΑ ΧΩΡΙΣ ΦΥΛΛΟ ,ΦΑΚΕΣ ΜΟΥΤΖΕΝΤΡΑ,ΧΟΥΜΟΥΣ ,BROWNIE COOKIE
 https://www.omegatv.com.cy/cgibin/hweb?-A=227467&-V=vod|webfulldig
+#EXTINF:-1 group-title="Season 7",Σεζόν 07 Επεισόδιο 011 ΕΠΙΠΛΟΓΚΟΥΡΜΕΔΙΕΣ - ΛΑΖΑΝΙΑ ΧΟΡΤΟΦΑΓΙΚΑ , ΕΛΙΩΤΗ , PARIS BREST
+https://www.omegatv.com.cy/cgibin/hweb?-A=228351&-V=vod|webfulldig
