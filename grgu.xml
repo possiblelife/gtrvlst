@@ -35976,18 +35976,11 @@ Live headlines,breaking news, analysis and interviews from Europe's News Centre.
     <title lang="el">ΠΑΟΚ- ΑΕΛ Novibet</title>
     <desc lang="el">PLAYOFFS Κύπελλο Ελλάδας</desc>
   </programme>
-<programme start="20261225000000 +0200" stop="20261225200000 +0200" channel="onenext">
-<title lang="el">ONE NEXT XMAS</title>
-<desc lang="el">Χριστουγεννιάτικο πρόγραμμα του ONE NEXT.</desc>
-<category lang="el">Ψυχαγωγία</category>
-</programme>
-<programme start="20261225200000 +0200" stop="20261225200500 +0200" channel="onenext">
-<title lang="el">ONE NEXT DARKRUSH</title>
-<category lang="el">Ψυχαγωγία</category>
-</programme>
-<programme start="20261225200500 +0200" stop="20261226000000 +0200" channel="onenext">
-<title lang="el">ONE NEXT XMAS</title>
-<desc lang="el">Χριστουγεννιάτικο πρόγραμμα του ONE NEXT.</desc>
-<category lang="el">Ψυχαγωγία</category>
+<programme start="20261226000000 +0200" stop="20261227000000 +0200" channel="onenext">
+<title lang="el">ONE NEXT XMAS [Κ]</title>
+<desc lang="el">Χριστουγεννιάτικο πρόγραμμα του ONE NEXT με εορταστικό περιεχόμενο.</desc>
+<rating system="ONE NEXT">
+<value>Κ</value>
+</rating>
 </programme>
 </tv>
