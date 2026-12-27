@@ -457,6 +457,10 @@ https://www.mad.gr/mad-tv-player/|weballdig
 https://ellastvmax.gotdns.com/freetv/madworldtv/index.m3u8
 #EXTINF:-1 group-title="ΜΟΥΣΙΚΗ"  tvg-logo="hub://logs/kisshd.webp" ,KISS HD
 https://kisstv.siliconweb.com/kissfm/kisstv/chunks.m3u8
+#EXTINF:-1 group-title="ΜΟΥΣΙΚΗ" tvg-name="Music Hits TV" tvg-logo="hub://logs/MHTV.webp" ,Music Hits TV
+https://musichitstvlive.starwebradiogr.workers.dev/live.m3u8
+#EXTINF:-1 group-title="ΜΟΥΣΙΚΗ" tvg-name="Music Hits TV" tvg-logo="hub://logs/MHTV.webp" ,Music Hits TV (2)
+https://183.giatvcdn.com/ssh101/ssh101/mkmhtv/playlist.m3u8
 #EXTINF:-1 group-title="ΜΟΥΣΙΚΗ"   tvg-logo="hub://logs/baraza2.webp" tvg-website="https://app.barazaradio.com/" ,Baraza Music
 https://media2.streambrothers.com:19360/jrmrzudjpv/jrmrzudjpv.m3u8
 #EXTINF:-1 group-title="ΜΟΥΣΙΚΗ"   tvg-logo="hub://logs/baraza2.webp" tvg-website="https://app.barazaradio.com/" ,Baraza 80'S MUSIC
