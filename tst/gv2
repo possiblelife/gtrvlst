@@ -3,19 +3,19 @@ https://ert-live.siliconweb.com/bpk-tv/ERT1/drm/index.mpd|license_type=clearkey&
 #EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ"  tvg-id="ert1" tvg-logo="hub://logs/ERT1.webp" tvg-name="ΕΡΤ1" tvg-website="https://www.ertflix.gr" ,ΕΡΤ1 (vip)
 sec:ch4
 #EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ"  tvg-id="ert1" tvg-logo="hub://logs/ERT1.webp" tvg-name="ΕΡΤ1" tvg-website="https://www.ertflix.gr" ,ΕΡΤ1 HD (2)
-https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERT1/drm/index.mpd|license_type=clearkey&license_key=8011d97516cf5853846112834cb9bd8f:726916a29a0a349cb828c34503087528&stream_headers={User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36} 
+https://702e2e484b144c71ba38bca0d41f37cd.msvdn.net/bpk-tv/ERT1/drm/index.mpd|license_type=clearkey&license_key=8011d97516cf5853846112834cb9bd8f:726916a29a0a349cb828c34503087528&stream_headers={User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36} 
 #EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ"  tvg-id="ert2" tvg-logo="hub://logs/ERT2_SPOR.webp" tvg-name="ΕΡΤ2" tvg-website="https://www.ertflix.gr" ,ΕΡΤ2 HD ΣΠΟΡ
 https://ert-live.siliconweb.com/bpk-tv/ERT2/drm/index.mpd|license_type=clearkey&license_key=0cbd5b84b71b52868db8dff76aea048b:c229f59c5ca8263292876ed306ccd110&stream_headers={User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36}
 #EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ"  tvg-id="ert2" tvg-logo="hub://logs/ERT2_SPOR.webp" tvg-name="ΕΡΤ2" tvg-website="https://www.ertflix.gr" ,ΕΡΤ2 (vip)
 sec:ch7
 #EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ"  tvg-id="ert2" tvg-logo="hub://logs/ERT2_SPOR.webp" tvg-name="ΕΡΤ2" tvg-website="https://www.ertflix.gr" ,ΕΡΤ2 HD ΣΠΟΡ (2)
-https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERT2/drm/index.mpd|license_type=clearkey&license_key=0cbd5b84b71b52868db8dff76aea048b:c229f59c5ca8263292876ed306ccd110&stream_headers={User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36}
+https://702e2e484b144c71ba38bca0d41f37cd.msvdn.net/bpk-tv/ERT2/drm/index.mpd|license_type=clearkey&license_key=0cbd5b84b71b52868db8dff76aea048b:c229f59c5ca8263292876ed306ccd110&stream_headers={User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36}
 #EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ"  tvg-id="ert3" tvg-logo="hub://logs/ERT3.webp" tvg-name="ΕΡΤ3" tvg-website="https://www.ertflix.gr" ,ΕΡΤ3 HD
 https://ert-live.siliconweb.com/bpk-tv/ERT3/drm/index.mpd|license_type=clearkey&license_key=074f980584505cd08290a4793e9d898f:c53bf8fd647f5fad1dbba732dfd1ec9e&stream_headers={User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36}
 #EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ"  tvg-id="ert3" tvg-logo="hub://logs/ERT3.webp" tvg-name="ΕΡΤ3" tvg-website="https://www.ertflix.gr" ,ΕΡΤ3 (vip)
 sec:ch8
 #EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ"  tvg-id="ert3" tvg-logo="hub://logs/ERT3.webp" tvg-name="ΕΡΤ3" tvg-website="https://www.ertflix.gr" ,ΕΡΤ3 (2)
-https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERT3/drm/index.mpd|license_type=clearkey&license_key=074f980584505cd08290a4793e9d898f:c53bf8fd647f5fad1dbba732dfd1ec9e&stream_headers={User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36}
+https://702e2e484b144c71ba38bca0d41f37cd.msvdn.net/bpk-tv/ERT3/drm/index.mpd|license_type=clearkey&license_key=074f980584505cd08290a4793e9d898f:c53bf8fd647f5fad1dbba732dfd1ec9e&stream_headers={User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36}
 #EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ"   tvg-id="ert-news" tvg-logo="hub://logs/ertnews.webp" tvg-name="ΕΡΤ News" tvg-website="https://www.ertflix.gr" ,ΕΡΤ News
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews/default/index.mpd
 #EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ"   tvg-id="ert-news" tvg-logo="hub://logs/ertnews.webp" tvg-name="ΕΡΤ News" tvg-website="https://www.ertflix.gr" ,ΕΡΤ News (1)
@@ -26,12 +26,12 @@ https://mcdn.antennaplus.gr/live/media0/Ant1/HLS/Ant1.m3u8
 sec:ch3
 #EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ"  tvg-id="ANT1" tvg-logo="hub://logs/ANT1.webp" tvg-name="ANT1" tvg-website="https://watch.antennaplus.gr/#/" ,ANT1 (4)
 https://aliez5.me/live/4df8st7j9mcd6fh5waoi/|weballdig
-#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ"  tvg-id="Mega" tvg-logo="hub://logs/mega.webp" tvg-name="MEGA" tvg-website="https://www.megatv.com/" ,MEGA HD
-https://embed.vindral.com/?core.channelId=alteregomedia_megatv1_ci_6cc490c7-e5c6-486b-acf0-9bb9c20fa670&core.minBufferTime=2000&player.aspectRatio=16:9|webepg zoom=100 scroll=0,0
 #EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ"  tvg-id="Mega" tvg-logo="hub://logs/mega.webp" tvg-name="MEGA" tvg-website="https://www.megatv.com/" ,MEGA HD (2)
 https://c98db5952cb54b358365984178fb898a.msvdn.net/live/S65837586/neDzj4HuSpPr/playlist.m3u8
 #EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ"  tvg-id="Mega" tvg-logo="hub://logs/mega.webp" tvg-name="MEGA" tvg-website="https://www.megatv.com/" ,MEGA (vip)
 sec:ch1
+#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ"  tvg-id="Mega" tvg-logo="hub://logs/mega.webp" tvg-name="MEGA" tvg-website="https://www.megatv.com/" ,MEGA HD
+https://embed.vindral.com/?core.channelId=alteregomedia_megatv1_ci_6cc490c7-e5c6-486b-acf0-9bb9c20fa670&core.minBufferTime=2000&player.aspectRatio=16:9|webepg zoom=100 scroll=0,0
 #EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ"  tvg-id="Mega" tvg-logo="hub://logs/mega.webp" tvg-name="MEGA" tvg-website="https://www.megatv.com/" ,MEGA (4)
 https://aliez5.me/live/uab2p85ge9b1h98355dc/|weballdig
 #EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ"  tvg-id="SKAI" tvg-logo="hub://logs/skai.webp" tvg-name="SKAI" tvg-website="https://www.skaitv.gr/" ,SKAI HD (1)
