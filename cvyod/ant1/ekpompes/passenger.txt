@@ -84,3 +84,5 @@ https://www.ant1live.com/webtv/podcasts/psyhagogia/passenger/epeisodio-9|webfull
 https://www.ant1live.com/webtv/podcasts/psyhagogia/passenger/epeisodio-10-0|webfulldig
 #EXTINF:-1 group-title="Season4",ΕΠΕΙΣΟΔΙΟ 11
 https://www.ant1live.com/webtv/podcasts/psyhagogia/passenger/epeisodio-11|webfulldig
+#EXTINF:-1 group-title="Season4",ΕΠΕΙΣΟΔΙΟ 12
+https://www.ant1live.com/webtv/podcasts/psyhagogia/passenger/epeisodio-12|webfulldig

@@ -728,16 +728,6 @@ https://www.tvopen.gr/watch/194115/granadaispaniaparathrhthriosannikolasapisteyt
 https://www.tvopen.gr/watch/195227/boltasthnparamytheniapolhthsmpriz|webvidfulldig
 #EXTINF:-1 group-title="Όλα τα επεισόδια",Μπριζ: Στην «καρδιά» της πόλης την πλατεία Μαρκτ
 https://www.tvopen.gr/watch/195228/mprizsthnkardiathspolhsthnplateiamarkt|webvidfulldig
-#EXTINF:-1 group-title="Όλα τα επεισόδια",Άμστερνταμ: Βραδινή βόλτα στην αμαρτωλή συνοικία της πόλης
-https://www.tvopen.gr/watch/195962/amsterntambradinhboltasthnamartolhsynoikiathspolhs|webvidfulldig
-#EXTINF:-1 group-title="Όλα τα επεισόδια",Ρομαντική βόλτα στα κανάλια του Άμστερνταμ
-https://www.tvopen.gr/watch/195963/romantikhboltastakanaliatoyamsterntam|webvidfulldig
-#EXTINF:-1 group-title="Όλα τα επεισόδια",Το σπίτι της Άννας Φράνκ στο Άμστερνταμ
-https://www.tvopen.gr/watch/196653/tospitithsannasfrankstoamsterntam|webvidfulldig
-#EXTINF:-1 group-title="Όλα τα επεισόδια",Βόλτα στους 9 δρόμους, την πιο όμορφη γωνιά του Άμστερνταμ
-https://www.tvopen.gr/watch/196654/boltastoys9dromoysthnpioomorfhgoniatoyamsterntam|webvidfulldig
-#EXTINF:-1 group-title="Όλα τα επεισόδια",Μία συναρπαστική βόλτα στην Παλιά Πόλη της Αβάνας
-https://www.tvopen.gr/watch/197359/miasynarpastikhboltasthnpaliapolhthsabanas|webvidfulldig
 #EXTINF:-1 group-title="Όλα τα επεισόδια",La Bodeguita de Media: Το ιστορικό μπαρ των διασημοτήτων
 https://www.tvopen.gr/watch/197360/labodeguitademediatoistorikompartondiashmothton|webvidfulldig
 #EXTINF:-1 group-title="Όλα τα επεισόδια",Καπιτώλιο της Αβάνας – Το σήμα κατατεθέν της πόλης
@@ -750,6 +740,16 @@ https://www.tvopen.gr/watch/198883/koybaelkristoboltasthnkardiathsalhthinhsabana
 https://www.tvopen.gr/watch/198884/abanalacoronaenaergostasiopoyrongematoaromatakaiistoria|webvidfulldig
 #EXTINF:-1 group-title="Όλα τα επεισόδια",Κούβα: Χερσόνησος Ζαπάτα – Το μέρος όπου ζούσαν παλιά οι Ινδιάνοι
 https://www.tvopen.gr/watch/199618/koybaxersonhsoszapatatomerosopoyzoysanpaliaoiindianoi|webvidfulldig
+#EXTINF:-1 group-title="Όλα τα επεισόδια",Άμστερνταμ: Βραδινή βόλτα στην αμαρτωλή συνοικία της πόλης
+https://www.tvopen.gr/watch/195962/amsterntambradinhboltasthnamartolhsynoikiathspolhs|webvidfulldig
+#EXTINF:-1 group-title="Όλα τα επεισόδια",Ρομαντική βόλτα στα κανάλια του Άμστερνταμ
+https://www.tvopen.gr/watch/195963/romantikhboltastakanaliatoyamsterntam|webvidfulldig
+#EXTINF:-1 group-title="Όλα τα επεισόδια",Το σπίτι της Άννας Φράνκ στο Άμστερνταμ
+https://www.tvopen.gr/watch/196653/tospitithsannasfrankstoamsterntam|webvidfulldig
+#EXTINF:-1 group-title="Όλα τα επεισόδια",Βόλτα στους 9 δρόμους, την πιο όμορφη γωνιά του Άμστερνταμ
+https://www.tvopen.gr/watch/196654/boltastoys9dromoysthnpioomorfhgoniatoyamsterntam|webvidfulldig
+#EXTINF:-1 group-title="Όλα τα επεισόδια",Μία συναρπαστική βόλτα στην Παλιά Πόλη της Αβάνας
+https://www.tvopen.gr/watch/197359/miasynarpastikhboltasthnpaliapolhthsabanas|webvidfulldig
 #EXTINF:-1 group-title="Όλα τα επεισόδια",Κούβα - Τρινιδάδ: Μία αποικιακή πόλη ταξίδι στο παρελθόν
 https://www.tvopen.gr/watch/199619/koybatrinidadmiaapoikiakhpolhtaxidistoparelthon|webvidfulldig
 #EXTINF:-1 group-title="Όλα τα επεισόδια",Ξάνθη: Τα πλακόστρωτα σοκάκια της Παλιάς Πόλης
