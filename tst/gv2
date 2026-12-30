@@ -378,9 +378,9 @@ https://l5.cloudskep.com/hellenictv/htv/playlist.m3u8
 https://fr.crystalweb.net:1936/grdchannel/grdchannel/playlist.m3u8
 #EXTINF:-1 group-title="ΔΙΑΔΙΚΤΥΑΚΑ" tvg-logo="hub://logs/xalastra.webp" tvg-website="https://kampanianews.gr/%CF%87%CE%B1%CE%BB%CE%AC%CF%83%CF%84%CF%81%CE%B1-%CF%84%CE%B7%CE%BB%CE%B5%CF%8C%CF%81%CE%B1%CF%83%CE%B7-live/" ,Xalastra
 https://alpha.streamhub.gr/tv/hls/MWAF31fK8gUQ74QsNYoZI1Ld9NPtyrzm/playlist.m3u8?prefer=live
-#EXTINF:-1 group-title="ΔΙΑΔΙΚΤΥΑΚΑ" tvg-name="Channel 8" tvg-logo="hub://logs/channel8.webp" ,Channel 8
+#EXTINF:-1 group-title="ΔΙΑΔΙΚΤΥΑΚΑ" tvg-id="channel8" tvg-name="Channel 8" tvg-logo="hub://logs/channel8.webp" ,Channel 8
 https://gra1.crystalweb.net:1936/channel8/channel8/playlist.m3u8
-#EXTINF:-1 group-title="ΔΙΑΔΙΚΤΥΑΚΑ" tvg-name="Channel 8" tvg-logo="hub://logs/channel8.webp" ,Channel 8 (2)
+#EXTINF:-1 group-title="ΔΙΑΔΙΚΤΥΑΚΑ" tvg-id="channel8" tvg-name="Channel 8" tvg-logo="hub://logs/channel8.webp" ,Channel 8 (2)
 https://www.channel8.gr/|weballdig
 #EXTINF:-1 group-title="ΔΙΑΔΙΚΤΥΑΚΑ" tvg-name="ProNews" tvg-logo="hub://logs/pronews.webp" ,ProNews
 https://pro.free.hr:3887/live/pronewslive.m3u8
