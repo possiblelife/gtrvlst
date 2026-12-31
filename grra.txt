@@ -1592,6 +1592,8 @@ https://sc.cast-control.eu/stream/melodiatoronto
 https://jacksonspalace.radioca.st/stream?type=http&nocache=220
 #EXTINF:-1 group-title="ΔΙΑΔΙΚΤΥΑΚΑ" tvg-logo="hub://logsrad/discofm.webp" ,Disco FM
 https://stream.zeno.fm/8uhaz4x25bhvv
+#EXTINF:-1 group-title="ΔΙΑΔΙΚΤΥΑΚΑ" tvg-genre="Hits & Top 40" tvg-logo="hub://logsrad/next.webp" ,NEXT
+https://radio.nextfm.gr/live
 #EXTINF:-1 group-title="ΔΙΑΔΙΚΤΥΑΚΑ" tvg-genre="Ξένη & Dance" tvg-logo="hub://logsrad/velvetfm.webp",Velvet. (Αθήνα)
 https://link.onestreaming.com/velvetfm
 #EXTINF:-1 group-title="ΔΙΑΔΙΚΤΥΑΚΑ" tvg-genre="Ξένη & Dance" tvg-logo="hub://logsrad/AthensParty_Pride22.webp",Athens Party (Αθήνα)
